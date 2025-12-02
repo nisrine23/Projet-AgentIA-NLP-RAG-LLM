@@ -1,4 +1,4 @@
- 📝 Chatbot RAG pour la Gestion de Projet
+# 📝 Chatbot RAG pour la Gestion de Projet
 
 Ce notebook implémente un système de Retrieval Augmented Generation (RAG) pour créer un chatbot interactif capable de répondre à des questions sur le management de projet, en se basant sur un document PDF fourni.
 
